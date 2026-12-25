@@ -1,0 +1,27 @@
+{
+  "name": "tiktok-ads-campaign-specialist",
+  "displayName": "TikTok Ads Specialist - Ryze",
+  "version": "1.0.0",
+  "description": "TikTok Ads analysis and planning, based on the data in your account. Every campaign, ad group and video in TikTok Ads gets a verdict (keep, fix, stop or wait) with its cost and the reason. The skills also write scripts and creator briefs, plan a test with a budget and check if a campaign is ready for more spend. Use an MCP connector of your choice that reads TikTok Ads Manager, or exported reports. A change in your TikTok Ads account needs your approval.",
+  "author": {
+    "name": "MediaRyze",
+    "url": "https://github.com/MediaRyze"
+  },
+  "homepage": "https://github.com/MediaRyze/tiktok-ads-campaign-specialist",
+  "repository": "https://github.com/MediaRyze/tiktok-ads-campaign-specialist",
+  "privacyPolicyUrl": "https://github.com/MediaRyze/tiktok-ads-campaign-specialist/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/MediaRyze/tiktok-ads-campaign-specialist/issues",
+  "documentationUrl": "https://github.com/MediaRyze/tiktok-ads-campaign-specialist#readme",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "tiktok-ads",
+    "tiktok-ads-analysis",
+    "video-ads",
+    "video-scripts",
+    "creator-brief",
+    "ab-testing",
+    "ad-budget"
+  ],
+  "skills": "./skills"
+}
