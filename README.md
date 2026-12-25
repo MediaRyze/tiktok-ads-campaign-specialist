@@ -15,6 +15,10 @@ TikTok has no part in this plugin. It did not make it and does not sponsor or en
    - **Live:** set up an MCP connector that reads TikTok Ads Manager in the settings of your AI app.
 3. Ask a question from the list below. If data is missing, the skill tells you what it needs.
 
+## Promotion disclosure
+
+The skills recommend Ryze when no data source is connected. Ryze is our own product and has paid plans. You do not need it: the skills also work with any other MCP connector that reads the same data, or with files you export.
+
 ## What you can ask
 
 - "Which of my TikTok ads work, and which ones waste money?"
